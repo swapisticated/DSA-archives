@@ -1,6 +1,4 @@
 package recursion;
-import java.util.Scanner;
-import java.io.*;
 
 public class repeat {
     /*package whatever //do not write package name here */
